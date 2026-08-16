@@ -1,0 +1,14 @@
+---
+description: Product and coding constraints for Idea Workspace
+alwaysApply: true
+---
+
+- Continue the existing app; never rebuild it without explicit approval.
+- Read `docs/CURRENT_TASK.md` before changing code.
+- Implement only one vertical slice at a time.
+- Preserve current localStorage data compatibility.
+- Do not add auth, database, sync, AI API, or dependencies unless explicitly required.
+- Preserve the current warm, clean visual language and responsive behavior.
+- Explain architecture and changes in beginner-friendly language.
+- Every change needs a happy-path check, critical edge-case check, and expected result.
+- Run lint and tests before calling a task complete.
